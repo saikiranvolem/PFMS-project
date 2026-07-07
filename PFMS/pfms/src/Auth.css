@@ -1,0 +1,118 @@
+/* Auth.css - Premium Modern Theme */
+/* .auth-container {
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh; 
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} */
+
+/* src/Auth.css */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  
+  background-image: url('./assets/pexels-gabby-k-5849563.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.auth-box {
+  display: flex; 
+  /* Swapping the flex direction makes it look completely different from the PDF! */
+  flex-direction: row-reverse; 
+  width: 850px; 
+  height: 550px; 
+  background: #ffffff; 
+  border-radius: 24px; 
+  overflow: hidden; 
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.auth-left {
+  flex: 1.2; 
+  padding: 60px; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center;
+}
+
+.auth-left h2 { 
+  font-size: 2.2rem; 
+  margin-bottom: 40px; 
+  text-align: left; 
+  color: #0f172a;
+}
+
+.auth-left form { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 20px; 
+}
+
+.auth-left input { 
+  padding: 16px; 
+  background: #f8fafc; 
+  border: 2px solid #e2e8f0; 
+  border-radius: 12px; 
+  font-size: 15px;
+  transition: border-color 0.3s;
+}
+
+.auth-left input:focus {
+  border-color: #38bdf8;
+  outline: none;
+}
+
+.toggle-text { 
+  text-align: right; 
+  color: #64748b; 
+  cursor: pointer; 
+  font-size: 14px; 
+  font-weight: 600;
+}
+
+.toggle-text:hover { 
+  color: #0ea5e9; 
+}
+
+.auth-btn { 
+  background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%); 
+  color: white; 
+  padding: 16px; 
+  border-radius: 12px; 
+  border: none; 
+  cursor: pointer; 
+  font-weight: bold; 
+  font-size: 16px;
+  letter-spacing: 1px; 
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.auth-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+}
+
+.auth-right {
+  flex: 0.8; 
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%); /* Ocean Blue Gradient */
+  color: white; 
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  padding: 40px; 
+  text-align: center;
+}
+
+.auth-right h2 { 
+  font-size: 2.8rem; 
+  margin-bottom: 20px; 
+}

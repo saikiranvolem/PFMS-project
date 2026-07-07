@@ -1,0 +1,52 @@
+/* Sidebar.css - Dark Mode Theme */
+.sidebar {
+  width: 260px;
+  background-color: #0f172a; /* Slate 900 */
+  border-right: none;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 0 15px rgba(0,0,0,0.05);
+}
+
+.sidebar-logo {
+  padding: 40px 25px;
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.sidebar-logo::after {
+  content: '.';
+  color: #38bdf8; /* Blue dot accent */
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 0 15px;
+}
+
+.sidebar-nav a {
+  text-decoration: none;
+  color: #94a3b8; /* Soft grey text */
+  padding: 16px 20px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-nav a:hover { 
+  background-color: #1e293b; 
+  color: #e2e8f0;
+  transform: translateX(5px); /* Slides the text slightly right on hover */
+}
+
+.sidebar-nav a.active-link {
+  background-color: #1e293b;
+  color: #ffffff;
+  border-left: 4px solid #38bdf8; /* Neon blue indicator line */
+  border-radius: 4px 12px 12px 4px;
+}

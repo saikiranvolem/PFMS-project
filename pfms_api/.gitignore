@@ -1,0 +1,7 @@
+__pycache__/
+finance.db
+*.sqlite3
+venv/
+env/
+.venv/
+.env
